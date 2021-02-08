@@ -1,0 +1,30 @@
+# SAVE-core (CLI tool)
+* [ ] calculate text diff from kotlin/native (cinterop with GNU diff?)
+* [ ] ktoml
+
+# SAVE Cloud
+## SAVE common
+* [ ] Describe domain model for projects and their test statistics
+
+## SAVE Backend
+* [ ] API endpoint to upload executable and script for its run configuration
+* [ ] CRUD for project data, return this data to frontend
+* [ ] Build base docker images for different test suites
+* [ ] Distributed (among containers) test execution
+
+## SAVE Frontend
+* [ ] initialize it - some template, needed dependencies, kotlin/js support
+* [ ] copy frontend resources to backend jar during build (see diktat-demo as an example)
+* [ ] create a form to upload executables
+* [ ] project view
+* [ ] dashboard view
+
+## SAVE agent
+* [ ] Lightweight process with HTTP API
+
+# Other
+## Repo
+* [ ] code style (diktat, detekt)
+
+## Database
+## Deployment
