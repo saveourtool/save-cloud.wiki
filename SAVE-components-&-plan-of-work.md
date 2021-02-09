@@ -1,6 +1,8 @@
 # SAVE-core (CLI tool)
 * [ ] calculate text diff from kotlin/native
 * [ ] ktoml
+* [ ] Describe types of test scenarios
+* [ ] Create CLI tool
 ## Choose diff tool
 Possible options:
 * GNU diff via cinterop (?)
