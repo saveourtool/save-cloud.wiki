@@ -17,6 +17,12 @@ Example project tree:
 .save.conf
 ```
 
+# Operation modes
+* Check IR
+* Check compilation success/errors
+* Check that compiled binaries can be executed
+* Check static analyzer: formatted text, reported error
+* Support benchmarks
 
 # Resluts
 * Badge
