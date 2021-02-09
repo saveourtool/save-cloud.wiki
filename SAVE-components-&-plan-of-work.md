@@ -1,5 +1,5 @@
 # SAVE-core (CLI tool)
-* [ ] calculate text diff from kotlin/native (cinterop with GNU diff?)
+* [ ] calculate text diff from kotlin/native (cinterop with GNU diff? Or just implement some well-known algorithm (Myers) ourselves?)
 * [ ] ktoml
 
 # SAVE Cloud
@@ -19,8 +19,9 @@
 * [ ] project view
 * [ ] dashboard view
 
-## SAVE agent
+## SAVE agent (SAVED - SAVE Daemon?)
 * [ ] Lightweight process with HTTP API
+* [ ] Runs SAVE CLI inside container
 
 # Other
 ## Repo
