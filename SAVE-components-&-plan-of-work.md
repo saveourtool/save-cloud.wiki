@@ -1,6 +1,11 @@
 # SAVE-core (CLI tool)
-* [ ] calculate text diff from kotlin/native (cinterop with GNU diff? Or just implement some well-known algorithm (Myers) ourselves?)
+* [ ] calculate text diff from kotlin/native
 * [ ] ktoml
+## Choose diff tool
+Possible options:
+* GNU diff via cinterop (?)
+* [google-diff-patch](https://github.com/google/diff-match-patch/tree/master/cpp) (looks *awfully bad*, cpp version is bound to Qt for some reason)
+* Write custom library (Myers algorithm seems like a pretty straightforward dynamic programming algorithm)
 
 # SAVE Cloud
 ## SAVE common
