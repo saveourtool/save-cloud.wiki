@@ -20,6 +20,7 @@ Possible options:
 * [ ] Monitoring (Actuator + Prometheus)
 
 ## SAVE Orchestrator
+* [ ] Describe DB schema for event states and execution history
 * [ ] Build base docker images for different test suites
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
