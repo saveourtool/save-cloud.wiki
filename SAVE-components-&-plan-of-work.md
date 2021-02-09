@@ -1,4 +1,5 @@
 # SAVE-core (CLI tool)
+* [ ] Investigate existing test frameworks and configuration options (LIT, kotlin compiler, gcc, ...)
 * [ ] calculate text diff from kotlin/native
 * [ ] ktoml
 * [ ] Describe types of test scenarios
@@ -16,13 +17,17 @@ Possible options:
 ## SAVE Backend
 * [ ] API endpoint to upload executable and script for its run configuration
 * [ ] CRUD for project data, return this data to frontend
+* [ ] Monitoring (Actuator + Prometheus)
+
+## SAVE Orchestrator
 * [ ] Build base docker images for different test suites
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
+* [ ] Write execution to DB, use this data for consolidation and backups
 
 ## SAVE Frontend
 * [ ] initialize it - some template, needed dependencies, kotlin/js support
 * [ ] copy frontend resources to backend jar during build (see diktat-demo as an example)
-* [ ] create a form to upload executables
+* [ ] create a form to upload executables (or, in general, add your project, via github link or other ways)
 * [ ] project view - name, owner or organization, history of tests execution
 * [ ] dashboard view - table with all analyzed projects
 
@@ -35,4 +40,7 @@ Possible options:
 * [ ] code style (diktat, detekt)
 
 ## Database
+* MySQL in Cloud
 ## Deployment
+* Prometheus
+* Grafana
