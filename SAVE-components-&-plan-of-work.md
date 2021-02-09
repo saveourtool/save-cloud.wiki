@@ -41,6 +41,11 @@ Possible options:
 
 ## Database
 * MySQL in Cloud
+* Tables:
+* * Projects
+* * Tests execution history
+* * Execution states (written by orchestrator)
 ## Deployment
+* How to deploy? - need to investigate. K8s for 2 servers? Or just bash script?
 * Prometheus
 * Grafana
