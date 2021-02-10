@@ -39,14 +39,16 @@ Possible options:
 # Other
 ## Repo
 * [ ] code style (diktat, detekt)
+* [ ] releases (upload CLI to GH releases, do we need maven central for other artifacts?)
+* [ ] automatic deployments via github actions (once we have deployment system)
 
 ## Database
 * MySQL in Cloud
 * Tables:
-* * Projects
-* * Tests execution history
-* * Execution states (written by orchestrator)
+  * Projects
+  * Tests execution history
+  * Execution states (written by orchestrator)
 ## Deployment
-* How to deploy? - need to investigate. K8s for 2 servers? Or just bash script?
+* Docker swarm seems easy enough: shipped with docker out-of-the-box, better than writing own tool. Alternatively: k8s, custom bash script.
 * Prometheus
 * Grafana
