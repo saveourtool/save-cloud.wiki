@@ -12,11 +12,11 @@ Possible options:
 
 # SAVE Cloud
 ## SAVE common
-* [ ] Describe domain model for projects and their test statistics
+* [ ] Describe domain model for projects and their test statistics (Vlad)
 
 ## SAVE Backend
 * [ ] API endpoint to upload executable and script for its run configuration
-* [ ] CRUD for project data, return this data to frontend
+* [ ] CRUD for project data, return this data to frontend (Vlad)
 * [ ] Monitoring (Actuator + Prometheus)
 
 ## SAVE Orchestrator
@@ -24,6 +24,7 @@ Possible options:
 * [ ] Build base docker images for different test suites
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
+* [ ] Write Dockerfile for orchestrator image; mount docker socket to communicate with daemon from inside the container: `-v /var/run/docker.sock:/var/run/docker.sock`
 
 ## SAVE Frontend
 * [ ] initialize it - some template, needed dependencies, kotlin/js support
