@@ -46,10 +46,10 @@ Possible options:
 ## Database
 * MySQL in Cloud
 * Tables:
-  * Projects
-  * Tests execution history
-  * Execution states (written by orchestrator)
+  * [ ] Projects
+  * [ ] Tests execution history
+  * [ ] Execution states (written by orchestrator)
 ## Deployment
-* Docker swarm seems easy enough: shipped with docker out-of-the-box, better than writing own tool. Alternatively: k8s, custom bash script.
-* Prometheus
-* Grafana
+* [ ] Docker swarm seems easy enough: shipped with docker out-of-the-box, better than writing own tool. Alternatively: k8s, custom bash script.
+* [ ] Prometheus with [Docker swarm SD](https://prometheus.io/docs/guides/dockerswarm/)
+* [ ] Grafana
