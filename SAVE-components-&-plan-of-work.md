@@ -21,7 +21,7 @@ Possible options:
 
 ## SAVE Orchestrator
 * [ ] Describe DB schema for event states and execution history
-* [ ] Build base docker images for different test suites
+* [ ] Build base docker images for different test suites; include SAVED in them and set CMD to SAVED
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
 * [ ] Write Dockerfile for orchestrator image; mount docker socket to communicate with daemon from inside the container: `-v /var/run/docker.sock:/var/run/docker.sock`
