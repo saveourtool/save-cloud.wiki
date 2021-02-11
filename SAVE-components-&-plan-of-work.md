@@ -21,6 +21,8 @@ Possible options:
 
 ## SAVE Orchestrator
 * [ ] Describe DB schema for event states and execution history
+  * Events: Active Agent - ID of test case - Time started - Time finished (nullable) - Status
+* [ ] Responds to Agent with batches of test IDs from Database, has some atomics to avoid race condition between multiple Agents.
 * [ ] Build base docker images for different test suites; include SAVED in them and set CMD to SAVED
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
@@ -34,8 +36,10 @@ Possible options:
 * [ ] dashboard view - table with all analyzed projects
 
 ## SAVE agent (SAVED - SAVE Daemon?)
-* [ ] Lightweight process with HTTP API
-* [ ] Runs SAVE CLI inside container
+* [ ] Lightweight process with HTTP API (ktor-native)
+* [ ] Runs SAVE CLI inside container (kotlin `platform.posix.system`)
+* [ ] Heathbeats to orchestrator (status, percent of tests done from batch)
+* [ ] When batch finished - streams data to backend, after 200 starts queryng orchestrator for next batch or Finish command (orchestrator waits for Finish from backend first, responds Wait to client and sets Waiting status in DB for this agent). As soon as backend sends Finish to Orchestrator, it starts responding to agent with either Finish or set of test IDs.
 
 # Other
 ## Repo
