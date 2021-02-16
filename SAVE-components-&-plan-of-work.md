@@ -40,6 +40,7 @@ Possible options:
 * [ ] Runs SAVE CLI inside container (kotlin `platform.posix.system`)
 * [ ] Heathbeats to orchestrator (status, percent of tests done from batch)
 * [ ] When batch finished - streams data to backend, after 200 starts queryng orchestrator for next batch or Finish command (orchestrator waits for Finish from backend first, responds Wait to client and sets Waiting status in DB for this agent). As soon as backend sends Finish to Orchestrator, it starts responding to agent with either Finish or set of test IDs.
+* [ ] Also should send SAVE execution logs (to Orc?) to store them on the box
 
 # Other
 ## Repo
