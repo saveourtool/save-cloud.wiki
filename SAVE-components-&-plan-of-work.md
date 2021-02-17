@@ -9,24 +9,25 @@ Possible options:
 * GNU diff via cinterop (?)
 * [google-diff-patch](https://github.com/google/diff-match-patch/tree/master/cpp) (looks *awfully bad*, cpp version is bound to Qt for some reason)
 * Write custom library (Myers algorithm seems like a pretty straightforward dynamic programming algorithm)
+* Create kotlin-diff-utils based on java-diff-utils
 
 # SAVE Cloud
 ## SAVE common
-* [ ] Describe domain model for projects and their test statistics (Vlad)
+* [ ] Describe domain model for projects and their test statistics
 
 ## SAVE Backend
 * [ ] API endpoint to upload executable and script for its run configuration
 * [ ] CRUD for project data, return this data to frontend (Vlad)
-* [ ] Monitoring (Actuator + Prometheus)
+* [x] Monitoring (Actuator + Prometheus)
 
 ## SAVE Orchestrator
-* [ ] Describe DB schema for event states and execution history
+* [x] Describe DB schema for event states and execution history
   * Events: Active Agent - ID of test case - Time started - Time finished (nullable) - Status
 * [ ] Responds to Agent with batches of test IDs from Database, has some atomics to avoid race condition between multiple Agents.
 * [ ] Build base docker images for different test suites; include SAVED in them and set CMD to SAVED
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
-* [ ] Write Dockerfile for orchestrator image; mount docker socket to communicate with daemon from inside the container: `-v /var/run/docker.sock:/var/run/docker.sock`
+* [x] Write Dockerfile for orchestrator image; mount docker socket to communicate with daemon from inside the container: `-v /var/run/docker.sock:/var/run/docker.sock`
 
 ## SAVE Frontend
 * [ ] initialize it - some template, needed dependencies, kotlin/js support
@@ -36,10 +37,10 @@ Possible options:
 * [ ] dashboard view - table with all analyzed projects
 
 ## SAVE agent (SAVED - SAVE Daemon?)
-* [ ] Lightweight process with HTTP API (ktor-native)
+* [x] Lightweight process with HTTP API (kotlin/native with ktor-client based on libcurl)
 * [ ] Runs SAVE CLI inside container (kotlin `platform.posix.system`)
-* [ ] Heathbeats to orchestrator (status, percent of tests done from batch)
-* [ ] When batch finished - streams data to backend, after 200 starts queryng orchestrator for next batch or Finish command (orchestrator waits for Finish from backend first, responds Wait to client and sets Waiting status in DB for this agent). As soon as backend sends Finish to Orchestrator, it starts responding to agent with either Finish or set of test IDs.
+* [x] Heathbeats to orchestrator (status, percent of tests done from batch)
+* [x] When batch finished - streams data to backend, after 200 starts queryng orchestrator for next batch or Finish command (orchestrator waits for Finish from backend first, responds Wait to client and sets Waiting status in DB for this agent). As soon as backend sends Finish to Orchestrator, it starts responding to agent with either Finish or set of test IDs.
 * [ ] Also should send SAVE execution logs (to Orc?) to store them on the box
 
 # Other
@@ -55,6 +56,6 @@ Possible options:
   * [ ] Tests execution history
   * [ ] Execution states (written by orchestrator)
 ## Deployment
-* [ ] Docker swarm seems easy enough: shipped with docker out-of-the-box, better than writing own tool. Alternatively: k8s, custom bash script.
-* [ ] Prometheus with [Docker swarm SD](https://prometheus.io/docs/guides/dockerswarm/)
-* [ ] Grafana
+* [x] Docker swarm seems easy enough: shipped with docker out-of-the-box, better than writing own tool. Alternatively: k8s, custom bash script.
+* [x] Prometheus with [Docker swarm SD](https://prometheus.io/docs/guides/dockerswarm/)
+* [x] Grafana
