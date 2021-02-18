@@ -45,6 +45,7 @@ Possible options:
 
 # Other
 ## Repo
+* [ ] Split into two repos: save and save-cloud
 * [x] code style (diktat, detekt)
 * [ ] releases (upload CLI to GH releases, do we need maven central for other artifacts?)
 * [ ] automatic deployments via github actions (once we have deployment system)
