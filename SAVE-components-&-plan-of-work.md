@@ -4,6 +4,7 @@
 * [ ] ktoml
 * [ ] Describe types of test scenarios
 * [ ] Create CLI tool
+* [ ] Execute part of tests batch (by id, not only by toml config)
 ## Choose diff tool
 Possible options:
 * GNU diff via cinterop (?)
@@ -14,6 +15,7 @@ Possible options:
 # SAVE Cloud
 ## SAVE common
 * [ ] Describe domain model for projects and their test statistics
+* [ ] Test Result: status <- [PASSED, FAILED, IGNORED, INTERNAL_ERROR (CLI exit 1), TEST_ERROR (CLI exit 42)]
 
 ## SAVE Backend
 * [ ] API endpoint to upload executable and script for its run configuration
@@ -28,6 +30,7 @@ Possible options:
 * [ ] Distributed (among containers) test execution - orchestrator should distribute work among workers, monitor and consolidate results
 * [ ] Write execution to DB, use this data for consolidation and backups
 * [x] Write Dockerfile for orchestrator image; mount docker socket to communicate with daemon from inside the container: `-v /var/run/docker.sock:/var/run/docker.sock`
+* [ ] Scale tests batch size according to execution duration, compares with heartbeat interval
 
 ## SAVE Frontend
 * [ ] initialize it - some template, needed dependencies, kotlin/js support
@@ -42,6 +45,7 @@ Possible options:
 * [x] Heathbeats to orchestrator (status, percent of tests done from batch)
 * [x] When batch finished - streams data to backend, after 200 starts queryng orchestrator for next batch or Finish command (orchestrator waits for Finish from backend first, responds Wait to client and sets Waiting status in DB for this agent). As soon as backend sends Finish to Orchestrator, it starts responding to agent with either Finish or set of test IDs.
 * [ ] Also should send SAVE execution logs (to Orc?) to store them on the box
+* [ ] New states: `CLI_FAILED`, `BACKEND_FAILURE`, `BACKEND_UNREACHABLE` instad of `ERROR`
 
 # Other
 ## Repo
