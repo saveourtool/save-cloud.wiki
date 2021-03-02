@@ -12,4 +12,4 @@
 
 4. Add Database configures
    
-   <img src="https://i.ibb.co/N3Y1ssK/save05.png" alt="save05" border="0">
+   <img src="https://i.ibb.co/vwQkm4S/save04.png" alt="save04" border="0">
