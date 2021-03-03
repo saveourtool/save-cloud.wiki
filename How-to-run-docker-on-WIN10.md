@@ -1,4 +1,4 @@
-### Instal Docker
+### Install Docker
 Docker is a useful and convenient tool that helps developers and development teams build and ship apps. It's very important to correctly instal and run docker to proper apps work.
 1. First of all, you need to enable`Windows Subsystem for Linux (WSL) 2` to launch docker on Windows. `WSL2` introduces a significant architectural change as it is a full Linux kernel built by Microsoft, allowing Linux containers to run natively without emulation.
    1. 1. Check Windows version [requerment](https://docs.microsoft.com/en-us/windows/wsl/install-win10#step-2---check-requirements-for-running-wsl-2) and run this command in PowerShell openned as Administrator
