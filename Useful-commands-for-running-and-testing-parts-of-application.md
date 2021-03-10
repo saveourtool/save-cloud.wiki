@@ -1,4 +1,6 @@
-Build and deploy preprocessor:
+Some important commands are described in `save-deploy/README.md`. This page contains some other snippets useful for manual testing.
+
+* Build and deploy preprocessor:
 ```bash
 $ ./gradlew :save-preprocesssor:bootBuildImage
 $ ./gradlew generateComposeFile
