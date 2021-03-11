@@ -19,3 +19,7 @@ Docker is a useful and convenient tool that helps developers and development tea
 
 ### Notion
 If you have an error with `\\.\pipe\docker_engine` you need to change directory to Docker folder ('C:\Program Files\Docker\Docker>') and run `DockerCli.exe -SwitchDaemon`.
+
+# Other prerequisites
+* Install msys2 and install `pacman -S mingw-w64-x86_64-curl` for save-agent
+* Install docker inside WSL (e.g. on Ubuntu) and install runsc runtime (see gvisor instructions). Run `ip a` and look for docker network IP (172...). Add it to test configuration of orchestrator. This is required to run orchestrator tests using runsc.
