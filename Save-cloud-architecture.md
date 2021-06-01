@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/akuleshov7/save-diagram/bcff86d6e8b3de62600d5f8d1754b40dad1b979f/Untitled%20Diagram.svg?token=AJEKGZXMSVEYYKJX7MDTYR3AWZO4I)
