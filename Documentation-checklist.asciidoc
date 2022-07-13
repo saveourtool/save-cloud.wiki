@@ -4,3 +4,7 @@
 See also:
 
  * the corresponding https://github.com/saveourtool/save-cli/wiki/Documentation-checklist[checklist] for `save-cli`.
+
+== `save-cloud` manual
+* [ ] Start a new document named either `info/save-manual.md` (Markdown) or `info/save-manual.adoc` (https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]). +
+https://www.jetbrains.com/idea/download/[_IDEA Community_] has built-in support for _Markdown_ and also an excellent https://plugins.jetbrains.com/plugin/7391-asciidoc[_AsciiDoc_ plug-in].
