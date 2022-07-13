@@ -8,3 +8,5 @@ See also:
 == `save-cloud` manual
 * [ ] Start a new document named either `info/save-manual.md` (Markdown) or `info/save-manual.adoc` (https://docs.asciidoctor.org/asciidoc/latest/[AsciiDoc]). +
 https://www.jetbrains.com/idea/download/[_IDEA Community_] has built-in support for _Markdown_ and also an excellent https://plugins.jetbrains.com/plugin/7391-asciidoc[_AsciiDoc_ plug-in].
+* [ ] Use the https://github.com/saveourtool/save-cloud/files/9094203/SAVE-manual.pptx[`SAVE-manual.pptx`] presentation as a base for a complete manual.
+Extract and expand text as necessary, and, wherever appropriate, transfer images and diagrams into the final document.
